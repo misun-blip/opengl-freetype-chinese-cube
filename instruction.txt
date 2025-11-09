@@ -1,0 +1,1 @@
+g++ MYcube.cpp -o MYcube.exe -lopengl32 -lglfw3 -lglew32 -lSOIL2 -lfreetype -lgdi32 -luser32 -lkernel32 -finput-charset=utf-8
